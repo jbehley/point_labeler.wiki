@@ -2,6 +2,8 @@
 
 Also see the other pages documenting the individual features.
 
+In the following, we will used LMB for the left mouse button, MMB for middle mouse button, and RMB for the right mouse button. Usually it is meant that you click with with the respective button to activate the functionality.
+ 
 ## Preparing the dataset
 
 When loading a dataset, the data must be organized as follows:
@@ -35,8 +37,14 @@ In the console output you will see the coordinates of the currently selected til
 For example, `200, -100, 50` denotes the tile at
 `x = 200 (red direction), y = -100 (green direction), z = 50`
 
-### Moving around
+### Tile selection
 
-* `Left Mouse Button + Drag`: Move in the x-y-direction (stay in z=constant plane)
-* `Middle Mouse Button + Drag`: Move in the y-z-direction (stay in x=constant plane)
-* `Right Mouse Button + Drag`: Change viewing angle of the camera
+As the whole point cloud contains billions of points, we use a *tile* to represent a small part of the point cloud. In the tile selection view on the left side, you can select square to load all point inside the selected tile. The currently selected tile is highlighted by a orange border.
+
+### Moving the camera 
+
+The following actions with change the viewpoint of the camera.
+
+* <kbd>Ctrl</kbd> + LMB: Move in the x-y-direction (stay in z=constant plane)
+* <kbd>Ctrl</kbd> + MMB: Move in the y-z-direction (stay in x=constant plane)
+* <kbd>Ctrl</kbd> + RMB: Change viewing angle of the camera
