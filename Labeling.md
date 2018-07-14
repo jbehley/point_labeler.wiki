@@ -4,6 +4,9 @@ There are some tools and features that should make it possible to easily label e
 
 (TODO: add picture from the interface.)
 
+LMB = Left Mouse Button
+RMB = Right Mouse Button
+
 ## Labels
 
 The currently active label that will be used to label points is selected from the colored label buttons in the toolbox.
