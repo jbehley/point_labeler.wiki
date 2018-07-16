@@ -47,6 +47,6 @@ car driving through the scene.
 
 The following actions with change the viewpoint of the camera.
 
-* <kbd>Ctrl</kbd> + LMB: Move in the x-y-direction (stay in z=constant plane)
-* <kbd>Ctrl</kbd> + MMB: Move in the y-z-direction (stay in x=constant plane)
+* <kbd>Ctrl</kbd> + LMB: Move in the x-y-direction _relative to the camera angle_ (stay in z=constant plane)
+* <kbd>Ctrl</kbd> + MMB: Move in the y-z-direction _relative to the camera angle_ (stay in x=constant plane)
 * <kbd>Ctrl</kbd> + RMB: Change viewing angle of the camera
