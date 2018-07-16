@@ -2,7 +2,7 @@
 
 If you select the `show single scan` check-box only the points belonging to a single Lidar-Pulse
 will be shown.
-Use the slider at the bottom or the two buttons `<kbd> < </kbd>` and `<kbd> > </kbd>` to move backwards or forwards through the single scans.
+Use the slider at the bottom or the two buttons `<kbd><</kbd>` and `<kbd>></kbd>` to move backwards or forwards through the single scans.
 
 The button `showImage` opens a new window and displays one of the RGB-images
 belonging to the scan that is currently selected,
