@@ -13,7 +13,7 @@ point cloud folder
 ├── velodyne/             -- directory containing ".bin" files with Velodyne point clouds.   
 ├── labels/   [optional]  -- label directory, will be generated if not present.  
 ├── image_2/  [optional]  -- directory containing ".png" files from the color camera.
-├── image_3/  [optional]  -- directory containing ".png" files from the other color camera (stereo).
+├── image_3/  [optional]  -- directory containing ".png" files from the other color camera (there are stereo cameras mounted on the car).
 ├── calib.txt [optional]  -- calibration of velodyne vs. camera. needed for projection of point cloud into camera.  
 └── poses.txt             -- file containing the poses of every scan, see below on how to obtain them.
 </pre>
