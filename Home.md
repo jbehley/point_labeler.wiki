@@ -25,7 +25,6 @@ The `rss2018_frame2model_loop` folder contains text files of the form
 `00.txt, 01.txt, 02.txt, ...`, choose the correct one for your sequence,
 move it to your point cloud folder and rename it to `poses.txt`. 
 
-
 ## Navigation in the Point Cloud
 
 There are three colored vectors indicating the orientation of the coordinate system:
@@ -40,6 +39,9 @@ For example, `200, -100, 50` denotes the tile at
 ### Tile selection
 
 As the whole point cloud contains billions of points, we use a *tile* to represent a small part of the point cloud. In the tile selection view on the left side, you can select square to load all point inside the selected tile. The currently selected tile is highlighted by a orange border.
+
+The red line running through the tiles shows the path of the
+car driving through the scene.
 
 ### Moving the camera 
 
