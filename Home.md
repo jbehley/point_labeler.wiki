@@ -46,7 +46,7 @@ car driving through the scene.
 ### Moving the camera 
 
 You have to hold the <kbd>Ctrl</kbd>-button for moving around in the scene.
-Moving is still possible even if you select the brush or polygon tool.
+Moving is still possible even while having the brush or polygon tool selected.
 
 The following actions will change the viewpoint of the camera:
 * <kbd>Ctrl</kbd> + LMB: Move in the x-y-direction _relative to the camera angle_ (stay in z=constant plane)
