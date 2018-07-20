@@ -38,7 +38,7 @@ In the console output you will see the **tile**-coordinates of the currently sel
 For example, `200, -100, 50` denotes the tile at
 `x = 200 (red direction), y = -100 (green direction)` with `tile size = 50`.
 
-
+[[/images/tile_coordinate_system_labeled.png|Tile coordinate system]]
 
 ### Tile selection
 
