@@ -40,6 +40,8 @@ For example, `200, -100, 50` denotes the tile at
 
 [[/images/tile_coordinate_system_labeled.png|Tile coordinate system]]
 
+[[/images/tiles_window_coordinate_system_labeled.png|Tiles window coordinate system]]
+
 ### Tile selection
 
 As the whole point cloud contains billions of points, we use a *tile* to represent a small part of the point cloud. In the tile selection view on the left side, you can select square to load all point inside the selected tile. The currently selected tile is highlighted by a orange border.
