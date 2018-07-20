@@ -27,14 +27,18 @@ move it to your point cloud folder and rename it to `poses.txt`.
 
 ## Navigation in the Point Cloud
 
-There are three colored vectors indicating the orientation of the coordinate system:
+There are three colored vectors which in the **tile**-coordinate system
+correspond to:
 * red vector for the x-direction
 * green vector for the y-direction
 * blue vector for the z-direction
+(Warning: In the OpenGL code the coordinates are different, red=x, blue=y, green=z (?))
 
-In the console output you will see the coordinates of the currently selected tile.
+In the console output you will see the **tile**-coordinates of the currently selected tile.
 For example, `200, -100, 50` denotes the tile at
-`x = 200 (red direction), y = -100 (green direction), z = 50`
+`x = 200 (red direction), y = -100 (green direction)` with `tile size = 50`.
+
+
 
 ### Tile selection
 
