@@ -8,3 +8,4 @@
 | <kbd>F</kbd> | filter|
 | <kbd>W</kbd><br><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> | Move camera parallel to the ground |
 | <kbd>C</kbd> | Change view to camera image perspective |
+|<kbd>&leftarrow;</kbd><kbd>&rightarrow;</kbd>| Next/Previous camera image |
