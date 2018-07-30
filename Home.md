@@ -54,7 +54,19 @@ car driving through the scene.
 You have to hold the <kbd>Ctrl</kbd>-button for moving around in the scene.
 Moving is still possible even while having the brush or polygon tool selected.
 
+
+#### RoSeCamera
+
 The following actions will change the viewpoint of the camera:
-* <kbd>Ctrl</kbd> + LMB: Move in the x-y-direction _relative to the camera angle_ (stay in z=constant plane)
-* <kbd>Ctrl</kbd> + MMB: Move in the y-z-direction _relative to the camera angle_ (stay in x=constant plane)
-* <kbd>Ctrl</kbd> + RMB: Change viewing angle of the camera
+| [[/images/LMB_HV_ctrl.png| <kbd>Ctrl</kbd> + LMB]] | Move in the x-y-direction _relative to the camera angle_ (stay in z=constant plane) |
+| [[/images/MMB_HV_ctrl.png| <kbd>Ctrl</kbd> + MMB]] | Move in the y-z-direction _relative to the camera angle_ (stay in x=constant plane) |
+| [[/images/RMB_HV_ctrl.png| <kbd>Ctrl</kbd> + RMB]] | Change viewing angle of the camera |
+| [[/images/Scroll_ctrl.png| <kbd>Ctrl</kbd> + Scroll]] | Zoom in/out |
+
+
+#### CADCamera
+
+The following actions will change the viewpoint of the camera:
+| [[/images/MMB_HV_ctrl.png| <kbd>Ctrl</kbd> + MMB]] | Rotate camera |
+| [[/images/RMB_HV_ctrl.png| <kbd>Ctrl</kbd> + RMB]] | Translate camera _relative to the camera view_ |
+| [[/images/Scroll_ctrl.png| <kbd>Ctrl</kbd> + Scroll]] | Zoom in/out |
