@@ -55,7 +55,7 @@ You have to hold the <kbd>Ctrl</kbd>-button for moving around in the scene.
 Moving is still possible even while having the brush or polygon tool selected.
 
 
-#### RoSeCamera
+#### Default
 
 The following actions will change the viewpoint of the camera:
 
@@ -67,7 +67,7 @@ The following actions will change the viewpoint of the camera:
 | [[/images/Scroll_ctrl.png \| Ctrl + Scroll]] | Zoom in/out |
 
 
-#### CADCamera
+#### CAD
 
 The following actions will change the viewpoint of the camera:
 
