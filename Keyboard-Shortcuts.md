@@ -1,7 +1,7 @@
 |Key|Function|
 |:-:|-|
-| <kbd>+</kbd> | increase point size |
-| <kbd>-</kbd> | decrease point size|
+| <kbd>+</kbd><kbd>-</kbd>  | Change point size |
+|<kbd>F1</kbd><kbd>F2</kbd><kbd>F3</kbd>| Change brush radius to 10/25/50 | 
 | <kbd>1</kbd> | brush|
 | <kbd>2</kbd> | polygon|
 | <kbd>O</kbd> | overwrite|
