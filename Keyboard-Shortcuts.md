@@ -9,3 +9,5 @@
 | <kbd>W</kbd><br><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> | Move camera parallel to the ground |
 | <kbd>C</kbd> | Change view to camera image perspective |
 |<kbd>&leftarrow;</kbd><kbd>&rightarrow;</kbd>| Next/Previous camera image |
+| <kbd>R</kbd> | Activate ground removal |
+| <kbd>Q/E</kbd> | Increase/Decrease threshold for ground removal. |
