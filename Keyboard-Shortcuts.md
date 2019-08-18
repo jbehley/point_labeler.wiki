@@ -11,3 +11,5 @@
 |<kbd>&leftarrow;</kbd><kbd>&rightarrow;</kbd>| Next/Previous camera image |
 | <kbd>R</kbd> | Activate ground removal |
 | <kbd>Q/E</kbd> | Increase/Decrease threshold for ground removal. |
+| <kbd>space</kbd> | Select instance. |
+| <kbd>J</kbd> or <kbd>0</kbd> | Join instances. |
