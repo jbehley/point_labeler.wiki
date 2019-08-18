@@ -2,7 +2,7 @@
 
 There are some tools and features that should make it possible to easily label even complicated point clouds.
 
-(TODO: add picture from the interface.)
+<img src="https://user-images.githubusercontent.com/11506664/63230050-ee4b9080-c207-11e9-93f5-43fdde367b0d.png" width="500">
 
 LMB = Left Mouse Button
 RMB = Right Mouse Button
