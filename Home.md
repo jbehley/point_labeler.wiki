@@ -14,16 +14,11 @@ point cloud folder
 ├── labels/   [optional]  -- label directory, will be generated if not present.  
 ├── image_2/  [optional]  -- directory containing ".png" files from the color camera.
 ├── image_3/  [optional]  -- directory containing ".png" files from the other color camera (there are stereo cameras mounted on the car).
-├── calib.txt [optional]  -- calibration of velodyne vs. camera. needed for projection of point cloud into camera.  
+├── calib.txt             -- calibration of velodyne vs. camera. needed for projection of point cloud into camera.  
 └── poses.txt             -- file containing the poses of every scan, see below on how to obtain them.
 </pre>
 
-To obtain the poses.txt go to
-<http://jbehley.github.io/projects/surfel_mapping/>
-and download the "Frame-to-Model (with loop closure)" poses.
-The `rss2018_frame2model_loop` folder contains text files of the form
-`00.txt, 01.txt, 02.txt, ...`, choose the correct one for your sequence,
-move it to your point cloud folder and rename it to `poses.txt`. 
+The velodyne folder contains the Velodyne scans in the KITTI `.bin` format, i.e., just binary floats, where each point is represented by 4 consecutive floats `(x,y,z,remission)`. The `calib.txt` contains the transformation from the Velodnye to the cameras, which is needed to convert the poses in `poses.txt`. We kept the original convention that the ground truth poses are given in the camera coordinate system. Thus each pose is transformed via `T.inv() * pose * T` into the velodyne coordinate system, where `T` corresponds to the transformation from Velodyne to camera coordinate system. The `poses.txt` contains the pose for each scan, which is applied before visualizing the points.
 
 ## Navigation in the Point Cloud
 
@@ -32,7 +27,6 @@ correspond to:
 * red vector for the x-direction
 * green vector for the y-direction
 * blue vector for the z-direction
-(Warning: In the OpenGL code the coordinates are different, red=x, blue=y, green=z (?))
 
 In the console output you will see the **tile**-coordinates of the currently selected tile.
 For example, `200, -100, 50` denotes the tile at
