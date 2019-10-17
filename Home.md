@@ -4,21 +4,14 @@ Also see the other pages documenting the individual features.
 
 In the following, we will used LMB for the left mouse button, MMB for middle mouse button, and RMB for the right mouse button. Usually it is meant that you click with with the respective button to activate the functionality.
  
-## Preparing the dataset
+ ## Overview
 
-When loading a dataset, the data must be organized as follows:
+[[/images/point_labeler_gui.png]]
 
-<pre>
-point cloud folder
-├── velodyne/             -- directory containing ".bin" files with Velodyne point clouds.   
-├── labels/   [optional]  -- label directory, will be generated if not present.  
-├── image_2/  [optional]  -- directory containing ".png" files from the color camera.
-├── image_3/  [optional]  -- directory containing ".png" files from the other color camera (there are stereo cameras mounted on the car).
-├── calib.txt             -- calibration of velodyne vs. camera. needed for projection of point cloud into camera.  
-└── poses.txt             -- file containing the poses of every scan, see below on how to obtain them.
-</pre>
+The point cloud is shown in the main view (1), where you also navigate with the mouse to get a closer view of the point cloud.
+The labels are selected in the box (2), where the currently selected label is shown by a pressed button. You can also select a label for filtering by using `CTRL` and clicking on the button. The timeline (3) enables you to select a specific laser scan, but this is only visible if you select show single scan from the Visuals tab of (2). The tile selector (4) is used to select a tile from a larger point cloud. The buttons in (5) are used for opening, saving a tile, reverting, etc.
 
-The velodyne folder contains the Velodyne scans in the KITTI `.bin` format, i.e., just binary floats, where each point is represented by 4 consecutive floats `(x,y,z,remission)`. The `calib.txt` contains the transformation from the Velodnye to the cameras, which is needed to convert the poses in `poses.txt`. We kept the original convention that the ground truth poses are given in the camera coordinate system. Thus each pose is transformed via `T.inv() * pose * T` into the velodyne coordinate system, where `T` corresponds to the transformation from Velodyne to camera coordinate system. The `poses.txt` contains the pose for each scan, which is applied before visualizing the points.
+
 
 ## Navigation in the Point Cloud
 
@@ -70,3 +63,5 @@ The following actions will change the viewpoint of the camera:
 | [[/images/MMB_HV_ctrl.png \| Ctrl + MMB]] | Rotate camera |
 | [[/images/RMB_HV_ctrl.png \| Ctrl + RMB]] | Translate camera _relative to the camera view_ |
 | [[/images/Scroll_ctrl.png \| Ctrl + Scroll]] | Zoom in/out |
+
+
